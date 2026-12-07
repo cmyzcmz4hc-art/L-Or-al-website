@@ -1,0 +1,942 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L'Oréal | The Business Behind Beauty</title>
+
+<style>
+:root {
+  --gold: #b89b65;
+  --cream: #f7f3ed;
+  --black: #141414;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: #222;
+  font-family: Arial, sans-serif;
+  line-height: 1.8;
+}
+
+header {
+  background: var(--black);
+  color: white;
+  padding: 22px;
+  text-align: center;
+}
+
+.logo {
+  font-size: 30px;
+  letter-spacing: 6px;
+}
+
+nav {
+  margin-top: 12px;
+}
+
+nav a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  margin: 8px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  min-height: 650px;
+  background:
+    linear-gradient(#0006,#0009),
+    url("hero.jpg") center/cover;
+  background-color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(45px,8vw,85px);
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.hero p {
+  max-width: 650px;
+  font-size: 18px;
+}
+
+.button {
+  display: inline-block;
+  background: var(--gold);
+  color: #111;
+  padding: 14px 30px;
+  text-decoration: none;
+  margin-top: 20px;
+}
+
+section {
+  max-width: 1150px;
+  margin: auto;
+  padding: 75px 25px;
+}
+
+.label {
+  color: #9c7c43;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px,5vw,45px);
+  line-height: 1.2;
+  margin: 15px 0 25px;
+}
+
+h3 {
+  line-height: 1.4;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.photo {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+  background: #e6ded1;
+}
+
+.founder {
+  object-position: center 25%;
+}
+
+.banner {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+}
+
+.caption {
+  color: #777;
+  font-size: 12px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.card {
+  background: white;
+  color: #222;
+  padding: 28px;
+  border-top: 3px solid var(--gold);
+  box-shadow: 0 5px 20px #00000008;
+}
+
+.number {
+  font-family: Georgia, serif;
+  font-size: 40px;
+  color: #94743e;
+  font-weight: bold;
+}
+
+.dark {
+  background: var(--black);
+  color: white;
+}
+
+.dark .label {
+  color: #d4b980;
+}
+
+.chart {
+  background: white;
+  color: #222;
+  padding: 30px;
+  margin: 30px 0;
+}
+
+.track {
+  background: #eee;
+  height: 32px;
+  margin-bottom: 20px;
+}
+
+.bar {
+  background: var(--gold);
+  height: 100%;
+  text-align: right;
+  padding-right: 10px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.process {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 15px;
+}
+
+.process div {
+  background: white;
+  color: #222;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid var(--gold);
+}
+
+.step {
+  font-size: 30px;
+  color: #94743e;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  color: #222;
+}
+
+th,td {
+  padding: 14px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background: #222;
+  color: white;
+}
+
+.quote {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  border-left: 4px solid var(--gold);
+  padding-left: 25px;
+}
+
+.references a {
+  color: #80612e;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  background: var(--black);
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+@media(max-width:700px) {
+  .split,.cards,.process {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 45px 20px;
+  }
+
+  .hero {
+    min-height: 480px;
+  }
+
+  .photo,.banner {
+    height: 280px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">L'ORÉAL GROUPE</div>
+  <nav>
+    <a href="#about">Company</a>
+    <a href="#history">History</a>
+    <a href="#finance">Financials</a>
+    <a href="#business">Business Model</a>
+    <a href="#global">Global Market</a>
+    <a href="#innovation">Innovation</a>
+    <a href="#career">Careers</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <p>FRENCH BUSINESS RESEARCH PROJECT</p>
+
+  <h1>The Business<br>Behind Beauty</h1>
+
+  <p>
+    Exploring L'Oréal's financial success,
+    global business strategy, scientific
+    innovation and future opportunities.
+  </p>
+
+  <a class="button" href="#about">
+    Discover the Company
+  </a>
+</div>
+
+<section id="about">
+  <p class="label">01 — Company Overview</p>
+  <h2>About L'Oréal Groupe</h2>
+
+  <div class="split">
+    <div>
+      <p>
+        L'Oréal is a French multinational
+        company founded in 1909 by
+        Eugène Schueller, a French chemist.
+        Its headquarters is located in
+        Clichy, near Paris, France.
+      </p>
+
+      <p>
+        It is the world's largest beauty
+        company, specializing in the research,
+        development, manufacturing and
+        distribution of beauty and personal
+        care products.
+      </p>
+
+      <p>
+        Its business combines science,
+        technology, international marketing
+        and innovation to meet the needs
+        of consumers worldwide.
+      </p>
+    </div>
+
+    <div>
+      <img class="photo" src="company.jpg"
+        alt="L'Oréal corporate headquarters">
+      <p class="caption">
+        L'Oréal corporate headquarters, France.
+      </p>
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="number">1909</div>
+      Year founded
+    </div>
+
+    <div class="card">
+      <div class="number">150+</div>
+      Countries of operation
+    </div>
+
+    <div class="card">
+      <div class="number">90,000+</div>
+      Employees worldwide
+    </div>
+
+    <div class="card">
+      <div class="number">4</div>
+      Major business divisions
+    </div>
+  </div>
+</section>
+
+<section id="history">
+  <p class="label">02 — Corporate History</p>
+  <h2>From a Small Business to a Global Leader</h2>
+
+  <div class="split">
+    <div>
+      <img class="photo founder"
+        src="founder.jpg"
+        alt="Eugène Schueller">
+      <p class="caption">
+        Eugène Schueller, founder of L'Oréal.
+      </p>
+    </div>
+
+    <div>
+      <h3>1909 — The Beginning</h3>
+      <p>
+        Eugène Schueller established the
+        company after developing hair dyes
+        using his knowledge of chemistry.
+      </p>
+
+      <h3>1963 — Stock Market Listing</h3>
+      <p>
+        L'Oréal became publicly listed on
+        the Paris stock exchange.
+      </p>
+
+      <h3>2018 — Digital Transformation</h3>
+      <p>
+        The company acquired ModiFace,
+        strengthening its digital beauty
+        technology capabilities.
+      </p>
+
+      <h3>2024 — Global Business Growth</h3>
+      <p>
+        Annual sales reached approximately
+        €43.49 billion.
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="dark">
+<section id="finance">
+  <p class="label">03 — Financial Performance</p>
+  <h2>The Financial Power of L'Oréal</h2>
+
+  <p>
+    L'Oréal generates billions of euros
+    annually through its international
+    business. The following figures
+    are based on the 2024 financial year.
+  </p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="number">€43.49B</div>
+      Annual revenue
+    </div>
+
+    <div class="card">
+      <div class="number">€8.69B</div>
+      Operating profit
+    </div>
+
+    <div class="card">
+      <div class="number">20.0%</div>
+      Operating profit margin
+    </div>
+
+    <div class="card">
+      <div class="number">+5.6%</div>
+      Reported annual sales growth
+    </div>
+  </div>
+
+  <div class="chart">
+    <h3>Annual Revenue Growth</h3>
+    <p>Revenue in billions of euros</p>
+
+    <strong>2021</strong>
+    <div class="track">
+      <div class="bar" style="width:71.7%">
+        €32.29B
+      </div>
+    </div>
+
+    <strong>2022</strong>
+    <div class="track">
+      <div class="bar" style="width:84.9%">
+        €38.26B
+      </div>
+    </div>
+
+    <strong>2023</strong>
+    <div class="track">
+      <div class="bar" style="width:91.5%">
+        €41.18B
+      </div>
+    </div>
+
+    <strong>2024</strong>
+    <div class="track">
+      <div class="bar" style="width:96.6%">
+        €43.49B
+      </div>
+    </div>
+
+    <p class="caption">
+      Source: L'Oréal annual financial results.
+      Chart scale: €45 billion.
+    </p>
+  </div>
+
+  <p>
+    Revenue represents the money earned
+    from sales. Operating profit is the
+    amount remaining after operating
+    expenses are deducted.
+  </p>
+
+  <p>
+    In 2024, approximately €20 of every
+    €100 in sales became operating profit.
+    This demonstrates the company's
+    ability to generate earnings from
+    its business activities.
+  </p>
+</section>
+</div>
+
+<section id="business">
+  <p class="label">04 — Business Model</p>
+  <h2>How Does L'Oréal Make Money?</h2>
+
+  <img class="banner" src="factory.jpg"
+    alt="L'Oréal manufacturing and production">
+
+  <p class="caption">
+    Manufacturing and production operations.
+  </p>
+
+  <p>
+    L'Oréal earns revenue by developing,
+    manufacturing and selling beauty
+    and personal care products.
+  </p>
+
+  <p>
+    The company sells its products through
+    supermarkets, department stores,
+    pharmacies, professional salons,
+    e-commerce platforms and its own
+    retail channels.
+  </p>
+
+  <h3>Four Main Sources of Revenue</h3>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Consumer Products</h3>
+      <p>
+        Affordable products for everyday
+        customers. Revenue is generated
+        through high sales volumes and
+        widespread distribution.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>L'Oréal Luxe</h3>
+      <p>
+        Premium cosmetics, skincare and
+        fragrances. The company generates
+        revenue through higher-priced
+        products and luxury positioning.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Dermatological Beauty</h3>
+      <p>
+        Science-based skincare products
+        designed to meet specific skin
+        needs and sold through pharmacies
+        and other retail channels.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Professional Products</h3>
+      <p>
+        Specialized hair care products
+        distributed through professional
+        salons and other sales channels.
+      </p>
+    </div>
+  </div>
+
+  <h3>How the Business Operates</h3>
+
+  <div class="process">
+    <div>
+      <span class="step">01</span>
+      <h3>Research</h3>
+      Develop formulas and technologies.
+    </div>
+
+    <div>
+      <span class="step">02</span>
+      <h3>Production</h3>
+      Manufacture products at scale.
+    </div>
+
+    <div>
+      <span class="step">03</span>
+      <h3>Distribution</h3>
+      Market and sell products worldwide.
+    </div>
+
+    <div>
+      <span class="step">04</span>
+      <h3>Profit</h3>
+      Generate earnings and reinvest.
+    </div>
+  </div>
+
+  <h3>Major Business Expenses</h3>
+
+  <table>
+    <tr>
+      <th>Expense</th>
+      <th>Purpose</th>
+    </tr>
+
+    <tr>
+      <td>Manufacturing</td>
+      <td>Raw materials and production</td>
+    </tr>
+
+    <tr>
+      <td>Marketing</td>
+      <td>Advertising and promotion</td>
+    </tr>
+
+    <tr>
+      <td>Research</td>
+      <td>New products and innovation</td>
+    </tr>
+
+    <tr>
+      <td>Human Resources</td>
+      <td>Employee salaries and training</td>
+    </tr>
+
+    <tr>
+      <td>Distribution</td>
+      <td>Transportation and logistics</td>
+    </tr>
+  </table>
+</section>
+
+<section id="global">
+  <p class="label">05 — International Business</p>
+  <h2>A Global Business Network</h2>
+
+  <p>
+    L'Oréal operates in more than 150
+    countries. Its international presence
+    allows it to reach different customers
+    and reduce dependence on a single market.
+  </p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Europe</h3>
+      Established markets and the
+      company's historical origins.
+    </div>
+
+    <div class="card">
+      <h3>North America</h3>
+      A major market for beauty
+      and personal care products.
+    </div>
+
+    <div class="card">
+      <h3>Asia</h3>
+      Diverse consumer needs and
+      opportunities in digital commerce.
+    </div>
+
+    <div class="card">
+      <h3>Emerging Markets</h3>
+      Opportunities for expansion
+      and long-term business growth.
+    </div>
+  </div>
+
+  <h3>Global Business Strategy</h3>
+
+  <p>
+    Rather than using exactly the same
+    strategy everywhere, L'Oréal adapts
+    its products, prices and marketing
+    to local cultures, consumer preferences
+    and economic conditions.
+  </p>
+</section>
+
+<div class="dark">
+<section id="innovation">
+  <p class="label">06 — Science and Technology</p>
+  <h2>Innovation as a Competitive Advantage</h2>
+
+  <div class="split">
+    <div>
+      <img class="photo" src="research.jpg"
+        alt="L'Oréal scientific research laboratory">
+    </div>
+
+    <div>
+      <p>
+        Research and development are
+        important parts of L'Oréal's
+        business strategy.
+      </p>
+
+      <p>
+        The company invests in chemistry,
+        biotechnology, artificial
+        intelligence and digital technology
+        to develop new products and
+        improve customer experiences.
+      </p>
+
+      <p>
+        These investments help L'Oréal
+        differentiate itself from competitors
+        and respond to changing consumer needs.
+      </p>
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Artificial Intelligence</h3>
+      Personalized beauty recommendations
+      and digital customer experiences.
+    </div>
+
+    <div class="card">
+      <h3>Scientific Research</h3>
+      Developing ingredients, formulas
+      and effective beauty products.
+    </div>
+
+    <div class="card">
+      <h3>E-commerce</h3>
+      Expanding sales through digital
+      platforms and online shopping.
+    </div>
+
+    <div class="card">
+      <h3>Acquisitions</h3>
+      Purchasing businesses to gain
+      technology and market opportunities.
+    </div>
+  </div>
+</section>
+</div>
+
+<section>
+  <p class="label">07 — Competitive Environment</p>
+  <h2>Major Competitors</h2>
+
+  <table>
+    <tr>
+      <th>Company</th>
+      <th>Country</th>
+      <th>Industry</th>
+    </tr>
+
+    <tr>
+      <td>Estée Lauder</td>
+      <td>USA</td>
+      <td>Premium beauty</td>
+    </tr>
+
+    <tr>
+      <td>Shiseido</td>
+      <td>Japan</td>
+      <td>Cosmetics</td>
+    </tr>
+
+    <tr>
+      <td>Unilever</td>
+      <td>UK</td>
+      <td>Consumer goods</td>
+    </tr>
+
+    <tr>
+      <td>Procter &amp; Gamble</td>
+      <td>USA</td>
+      <td>Personal care</td>
+    </tr>
+
+    <tr>
+      <td>Coty</td>
+      <td>USA</td>
+      <td>Beauty and fragrance</td>
+    </tr>
+  </table>
+
+  <h3>Why L'Oréal Is Competitive</h3>
+
+  <p>
+    Its competitive advantages include
+    scientific expertise, global distribution,
+    strong financial resources, product
+    diversification and continuous innovation.
+  </p>
+</section>
+
+<section>
+  <p class="label">08 — Corporate Responsibility</p>
+  <h2>Building a Sustainable Future</h2>
+
+  <p>
+    Through its sustainability program,
+    L'Oréal for the Future, the company
+    aims to reduce the environmental
+    impact of its business operations.
+  </p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Climate Action</h3>
+      Reducing greenhouse gas emissions.
+    </div>
+
+    <div class="card">
+      <h3>Water Management</h3>
+      Improving water efficiency in factories.
+    </div>
+
+    <div class="card">
+      <h3>Sustainable Packaging</h3>
+      Developing recyclable and refillable
+      packaging solutions.
+    </div>
+
+    <div class="card">
+      <h3>Responsible Sourcing</h3>
+      Improving the sustainability
+      of raw materials.
+    </div>
+  </div>
+</section>
+
+<section id="career">
+  <p class="label">09 — Personal Perspective</p>
+  <h2>Why I Admire L'Oréal</h2>
+
+  <p class="quote">
+    Behind beauty is a business built
+    on science, creativity and innovation.
+  </p>
+
+  <p>
+    I admire L'Oréal because it combines
+    scientific research with successful
+    international business strategies.
+    I am interested in how the company
+    understands different consumers
+    while maintaining strong financial
+    performance.
+  </p>
+
+  <h2>Why I Want to Work for L'Oréal</h2>
+
+  <div class="split">
+    <div>
+      <img class="photo" src="team.jpg"
+        alt="International corporate workplace">
+    </div>
+
+    <div>
+      <p>
+        As an international student,
+        I would like to work in a
+        multicultural environment where
+        I can communicate with people
+        from different countries.
+      </p>
+
+      <p>
+        I am interested in international
+        business, marketing and consumer
+        behavior. Working for L'Oréal
+        would allow me to develop my
+        professional skills and learn
+        about global business management.
+      </p>
+
+      <p>
+        I would also like to contribute
+        my creativity and international
+        perspective to the company's
+        future growth.
+      </p>
+
+      <a class="button"
+        href="https://careers.loreal.com/"
+        target="_blank" rel="noopener">
+        Explore Careers
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="references">
+  <p class="label">10 — Research Sources</p>
+  <h2>References</h2>
+
+  <p>
+    <a href="https://www.loreal.com/en/">
+      L'Oréal Groupe — Official Website
+    </a>
+  </p>
+
+  <p>
+    <a href="https://www.loreal-finance.com/en/annual-report-2024/">
+      L'Oréal — 2024 Annual Report
+    </a>
+  </p>
+
+  <p>
+    <a href="https://www.loreal-finance.com/eng/">
+      L'Oréal Finance — Financial Information
+    </a>
+  </p>
+
+  <p>
+    <a href="https://careers.loreal.com/">
+      L'Oréal — Official Careers Website
+    </a>
+  </p>
+
+  <h3>Photograph Credits</h3>
+  <p>
+    Add the original source links for
+    your six photographs here.
+  </p>
+</section>
+
+<footer>
+  <div class="logo">L'ORÉAL GROUPE</div>
+
+  <p>Create the beauty that moves the world.</p>
+
+  <p>French Businesses | University Research Project</p>
+
+  <small>Unofficial educational website.</small>
+</footer>
+
+</body>
+</html>
